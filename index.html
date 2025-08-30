@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <h1>My Interactive Page</h1>
+    <button id="openModal">Open Modal</button>
+  </nav>
+
+  <section>
+    <h2>Dropdown Menu</h2>
+    <select id="colorDropdown">
+      <option value="">Choose a background</option>
+      <option value="#ffd6e0">Pink</option>
+      <option value="#d6f0ff">Blue</option>
+      <option value="#e4ffd6">Green</option>
+    </select>
+  </section>
+
+  <section>
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2>Hello!</h2>
+      <p>This is a modal popup created with JavaScript 🎉</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
